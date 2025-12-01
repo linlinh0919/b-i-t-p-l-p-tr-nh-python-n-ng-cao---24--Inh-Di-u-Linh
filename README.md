@@ -1,1 +1,1 @@
-# b-i-t-p-l-p-tr-nh-python-n-ng-cao---24--Inh-Di-u-Linh
+# bài tập lập trình python nâng cao - 24 - Đinh Diệu Linh
